@@ -1,3 +1,4 @@
+<img width="916" height="516" alt="pbix picture" src="https://github.com/user-attachments/assets/8303a778-f90a-4b80-8d5c-7e90606e8b0c" />
 
 Cookie Company Sales Analysis | Excel & Power BI
 
